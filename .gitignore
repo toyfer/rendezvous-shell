@@ -1,0 +1,6 @@
+agent-arm64
+agent-amd64
+/rdvsh
+/rdvsh.exe
+/dist/
+/state/
